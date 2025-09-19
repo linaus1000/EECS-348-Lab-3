@@ -1,0 +1,18 @@
+body {
+    background-color: rgb(184, 136, 136);
+    color: black;
+    font-family: arial;
+    font-size: 18pt;
+    background-image: url("sunset.jpeg");
+    background-size: 100%;
+}
+
+
+body:hover {
+    background-color: rgb(157, 170, 212);
+    color: rgb(133, 191, 201);
+    font-family: arial;
+    font-size: 18pt;
+    background-image: url("sunset.jpeg");
+    background-size: 100%;
+}
